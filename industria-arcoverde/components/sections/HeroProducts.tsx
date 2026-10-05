@@ -6,8 +6,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const banners = [
     {
-        src: "/produtos/bunners/WhatsApp Image 2026-02-23 at 16.20.52.jpeg",
-        alt: "Linha Riso - Qualidade e Tradição",
+        src: "/produtos/bunners/amaciante-arcoverde.jpeg",
+        alt: "Amaciante Arcoverde - Maciez e Perfume por mais tempo",
     },
     {
         src: "/produtos/bunners/WhatsApp Image 2026-02-23 at 16.20.54.jpeg",
